@@ -1,0 +1,26 @@
+id: "003"
+type: 招标
+name: 天津现代职业技术学院 AI超级智能体平台采购
+status: closed
+budget: 264万元（最高限价同）
+deadline: 2026-09-02 10:30
+procurement_type: 公开招标
+tender_no: XCSD-2026-C-220
+purchaser: 天津现代职业技术学院
+why_matters: AI超级智能体平台采购，264万规模可观；但仅剩3天，来不及准备高质量投标材料。
+constraints: 不接受联合体 / 不接受进口产品 / 30个工作日交付
+file_source: 天津信诚盛德工程咨询有限公司（华苑产业园区梓苑路6号C座2幢215室）
+platform: 天津市公共资源交易平台
+url: https://ggzy.zwfwb.tj.gov.cn/jyxxcggg/1759588.jhtml
+timeline:
+  - "2026-08-30: 系统首跑发现并建档；距截止仅3天，评估后大概率放弃投标，作市场价格参考（264万=高校智能体平台锚点）"
+  - "2026-08-30 PM: 方案C试跑对账复核：无延期公告；维持默认放弃决策，剩2天"
+next_action: 决策——放弃（默认）或紧急接触代理机构问是否延期
+priority: low
+
+outcome:
+  winner: 合肥中科类脑智能技术有限公司
+  winning_amount: 248万元
+  outcome_date: 2026-09-02
+  source: http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202609/t20260902_27255293.htm
+  note: "预算264万，评审得分97.40；30个工作日交付。"

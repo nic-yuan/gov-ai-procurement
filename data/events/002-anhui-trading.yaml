@@ -1,0 +1,28 @@
+id: "002"
+type: 招标
+name: 安徽公共资源交易集团"人工智能委托开发"项目（综合管理方向）
+status: closed
+budget: 估算220万元（自筹）
+deadline: 2026-09-18
+procurement_type: 公开招标
+purchaser: 安徽公共资源交易集团
+tender_no: 2026HEFRZ0066
+content: >-
+  AI场景底座 / 专属大模型 / 智能办公 / 智慧合同 / 智慧法务 / 信创适配
+why_matters: >-
+  智慧合同 + 智慧法务 = 内控合规Agent产品定位完全重叠；
+  有18天准备期，比枝江更从容；SOX/合同审查/法务合规模块可直接复用作技术响应。
+platform: huiyicai.cn（安徽公共资源交易集团，官网免费下载招标文件）
+url: https://huiyicai.cn/qybfront/jyxx/001005/001005002/001005002006/20260828/3b0f11d4-713a-4a4e-b0d1-8998a7561b97.html
+timeline:
+  - "2026-08-30: 系统首跑发现并建档；截止9/18，剩19天"
+  - "2026-08-30 PM: 方案C试跑对账复核：无新公告；同日发现深圳交易集团智能体平台标93万（005）——'交易集团建AI底座'两例验证，行业性需求确认"
+next_action: 本周内注册huiyicai供应商账号 + 下载招标文件逐条评估
+priority: high
+
+outcome:
+  winner: 泛微网络科技股份有限公司
+  winning_amount: 216.8万元
+  outcome_date: 2026-09-22
+  source: https://www.ahggzyjt.com:8810/jyjg/004001/004001003/20260922/baeba9fb-500d-42b1-aeb4-683400dea2c7.html
+  note: "预算220万，中标216.8万；资质/业绩/项目负责人要求均为空，不接受联合体。"

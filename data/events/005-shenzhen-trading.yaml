@@ -1,0 +1,30 @@
+id: "005"
+type: 招标
+name: 深圳交易集团2026年智能体开发平台软件及配套服务项目
+status: closed
+budget: 93万元（采购控制价，编号YG26QG0048471-01）
+deadline: 2026-09-07 14:30   # 公告期至9/7 14:30，已由标讯聚合源交叉确认
+procurement_type: 公开招标（深圳阳光采购平台）
+purchaser: 深圳交易集团（市属国企，公共资源交易综合服务载体）
+content: >-
+  智能体开发平台软件及配套服务 + 模型资源配套（大语言模型/文生图/文生视频/
+  联网检索SAAS服务资源包）；一站式支撑公共资源交易场景数字智能应用。
+why_matters: >-
+  公共资源交易集团 + 智能体开发平台 = 与安徽交易集团002同赛道同客户画像，
+  "交易集团做AI底座"正在成为行业性需求（002+005两例验证）；政策依据为八部委
+  发改法规〔2026〕195号《关于加快招标投标领域人工智能推广应用的实施意见》
+  ——招投标领域AI推广是政策明确方向，内控审计Agent可切入选址评审环节。
+constraints: 不接受联合体 / 无保证金 / 服务期480天（建设4月+试运行3月+运维1年）
+platform: 深圳阳光采购平台 szexgrp.com（https://szexgrp.com/jyfw/ygcgDetail.html?bidSectionNumber=YG26QG0048471-01&contentId=20603625）；中国招投标公共服务平台同步公告
+url: https://www.ulilink.com/newDetailsView?id=9c2a6a69bb7c7cd7d8a89e6ab64c1eaac211f6f64c61c55bf1d66f22da3c3a8c
+timeline:
+  - "2026-08-30: 方案C试跑搜索发现并建档；预算93万/公告期至9/7 14:30（标讯聚合源与阳光采购平台交叉确认）"
+next_action: 登录深圳阳光采购平台下载招标文件；与002安徽标并行评估（同类型响应材料可复用80%）
+priority: high
+
+outcome:
+  winner_candidate: 三六零数字安全科技集团有限公司
+  winning_amount: 89.62万元
+  outcome_date: 2026-09-09
+  source: https://szexgrp.com/jyfw/ygcgDetail.html?bidSectionNumber=YG26QG0048471-01&contentId=20628035&code=hxrgs&channelId=4161&crumb=ygcg
+  note: "候选人公示（2026-09-09～09-12）；控制价93万，不收保证金，不接受联合体，服务期480天。"

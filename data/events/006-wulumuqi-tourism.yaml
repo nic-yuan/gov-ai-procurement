@@ -1,0 +1,29 @@
+id: "006"
+type: 招标
+name: 乌鲁木齐文旅CityWalk智能导览智能体项目
+status: closed
+budget: 100万元（最高限价同）
+deadline: 2026-09-18 11:00
+procurement_type: 公开招标
+tender_no: XJXSJ-2026(ZC)-546
+purchaser: 乌鲁木齐市（公共资源交易中心）
+content: >-
+  智慧文旅伴游服务体系：10景区+3场馆覆盖、专属文旅数据库、文化语料库与
+  知识图谱、AI智能体/文化故事伴游/路线规划/推荐、长期运维与运营服务。
+why_matters: >-
+  AI智能体+知识图谱+数据库 = 能力结构匹配，但领域为文旅导览，与内控合规
+  偏离；非专门面向中小企业。建档目的：作西部文旅智能体市场价格锚点（100万）。
+constraints: 不接受联合体 / 非专门面向中小企业 / 3个月交付
+platform: 政采云 zcygov.cn（文件获取 2026-08-28 ~ 09-04）
+url: https://ggzy.wlmq.gov.cn/ggzy/jyxx/001002/001002001/20260828/c5a55ec8-a74a-4a7b-988a-10accf4cba9b.html
+timeline:
+  - "2026-08-30: 方案C试跑搜索发现并建档；截止9/18，文件获取窗口至9/4"
+next_action: 默认观察（领域偏离）；如投标需9/4前政采云获取文件
+priority: low
+
+outcome:
+  winner: 新华智云科技有限公司
+  winning_amount: 99.5万元
+  outcome_date: 2026-10-20
+  source: https://ggzy.xinjiang.gov.cn/xinjiangggzy_new/jyxx/001004/001004005/20261020/11010000382141401.html
+  note: "评审得分95.69；非专门面向中小企业；3个月交付。"

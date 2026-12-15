@@ -1,0 +1,31 @@
+id: "001"
+type: 招标
+name: 枝江市"人工智能+政务服务"项目
+status: closed          # tracking → submitted → won/lost/closed
+budget: 91.62万元
+deadline: 2026-09-08 10:00
+procurement_type: 竞争性磋商
+purchaser: 枝江市政务服务和大数据管理局
+content: 政务AI数字人 + 政务服务智能体 + 知识库搭建 + 大厅软硬件智能管控
+why_matters: >-
+  政务智能体+知识库 = 内控Agent产品能力直接对口；专门面向中小微企业（大厂被排除）；
+  竞争性磋商门槛低于公开招标；90日历天交付期可行。
+constraints: 不接受联合体 / 不接受进口产品 / 不接受合同分包
+file_acquisition_window: 2026-08-29 ~ 2026-09-04
+contact: 王绪强 13972580963
+contact_agency: 湖北永诚工程咨询 13697280307
+platform: 湖北省政府采购电子交易数据汇聚平台 czt.hubei.gov.cn/zchj/user（布络供应商客户端）
+url: https://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202608/t20260828_27229407.htm
+timeline:
+  - "2026-08-28: 招标公告发布（预算91.62万，磋商方式）"
+  - "2026-08-30: 系统首跑发现并建档；⚠️ 文件获取窗口 9/4 截止，剩5天"
+  - "2026-08-30 PM: 方案C试跑对账复核：无新公告/更正；同日发现深圳交易集团同类标（005），两标可并行评估"
+next_action: 注册湖北政采平台 + 下载布络客户端 + 9/4前获取磋商文件
+priority: high
+
+outcome:
+  winner: 湖北航天信息技术有限公司
+  winning_amount: 91.2万元
+  outcome_date: 2026-09-24
+  source: http://www.ccgp.gov.cn/cggg/dfgg/zbgg/202609/t20260924_27393518.htm
+  note: "第2次采购因通过符合性审查不足3家废标（2026-09-11）；第3次公告明确『非专门面向中小微企业』，本档案初记的『专门面向中小微、大厂被排除』有误，已更正。"

@@ -1,0 +1,10 @@
+﻿version: 1
+updated: 2026-12-15
+note: 政务智能体采购追踪档案库（已出结果；研究结论见 研究报告.md）
+
+index:
+  - {id: "001", file: "001-zhijiang-tender.yaml", type: 招标, status: closed, deadline: "2026-09-08", budget: 91.62万, name: 枝江市人工智能+政务服务, winner: 湖北航天信息技术, amount: 91.2万}
+  - {id: "002", file: "002-anhui-trading.yaml", type: 招标, status: closed, deadline: "2026-09-18", budget: 约220万, name: 安徽交易集团人工智能委托开发（综合管理）, winner: 泛微网络科技, amount: 216.8万}
+  - {id: "003", file: "003-tianjin-college.yaml", type: 招标, status: closed, deadline: "2026-09-02", budget: 264万, name: 天津现代职院AI超级智能体平台, winner: 合肥中科类脑, amount: 248万}
+  - {id: "005", file: "005-shenzhen-trading.yaml", type: 招标, status: closed, deadline: "2026-09-07", budget: 93万, name: 深圳交易集团智能体开发平台, winner: 三六零, amount: 89.62万}
+  - {id: "006", file: "006-wulumuqi-tourism.yaml", type: 招标, status: closed, deadline: "2026-09-18", budget: 100万, name: 乌鲁木齐文旅CityWalk智能体, winner: 新华智云, amount: 99.5万}
